@@ -1032,7 +1032,7 @@ class EpubToAudiobook:
                     if not any(char.isalnum() for char in sentence_groups[x]):
                         continue
                     retries = 2
-                    tempwav = "temp"+ str(partnum)+ "_" + str(x) + ".wav"
+                    tempwav = "temp"+ str(i)+ "_" + str(x) + ".wav"
                     tempflac = tempwav.replace("wav", "flac")
 
                     if os.path.isfile(tempwav):
